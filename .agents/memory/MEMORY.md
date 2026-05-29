@@ -1,0 +1,2 @@
+- [B2B App dark-only colors](b2b-dark-theme.md) — both light and dark keys must be set identically in constants/colors.ts for a dark-only Expo app; useColors.ts must use direct palette access not Record cast.
+- [B2B App i18n required keys](b2b-i18n.md) — `required` and `invalidNumber` translation keys must exist in both en and hi or TypeScript will reject useTranslation calls.
